@@ -1,0 +1,14 @@
+{
+    "search-results": "Kết quả tìm kiếm",
+    "filters": "Bộ lọc",
+    "sort-by": "Sắp xếp",
+    "sort-keys": {
+        "title": "Tiêu đề",
+        "price": "Giá"
+    },
+    "sort-directions": {
+        "ASC": "Từ thấp đến cao",
+        "DESC": "Từ cao đến thấp"
+    }
+}
+

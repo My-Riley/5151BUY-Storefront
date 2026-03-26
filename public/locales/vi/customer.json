@@ -1,0 +1,152 @@
+{
+    "home": "Trang chủ",
+    "signIn": "Đăng nhập",
+    "signInTitle": "Đăng nhập vào tài khoản của bạn",
+    "signUp": "Đăng ký",
+    "signUpTitle": "Tạo tài khoản mới",
+    "signOut": "Đăng xuất",
+    "resetPasswordTitle": "Đặt lại mật khẩu của bạn",
+    "addressesPageTitle": "Địa chỉ",
+    "or": "hoặc",
+    "signInWithGoogle": "Đăng nhập bằng Google",
+    "username": "Tên người dùng",
+    "password": "Mật khẩu",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "confirmPassword": "Xác nhận mật khẩu",
+    "forgotPassword": "Quên mật khẩu?",
+    "forgotPasswordTitle": "Đặt lại mật khẩu của bạn",
+    "email": "Địa chỉ email",
+    "newPassword": "Mật khẩu mới",
+    "confirmNewPassword": "Xác nhận mật khẩu mới",
+    "resetPassword": "Đặt lại mật khẩu",
+    "setPasswordTitle": "Đặt mật khẩu của bạn",
+    "setPasswordInstruction": "Vui lòng đặt mật khẩu cho tài khoản của bạn",
+    "setPassword": "Đặt mật khẩu",
+    "passwordSet": "Mật khẩu đã được đặt",
+    "passwordSetSuccess": "Mật khẩu của bạn đã được đặt thành công",
+    "signUpSuccess": "Bạn đã đăng ký thành công, vui lòng kiểm tra email để xác minh tài khoản",
+    "forgotPasswordSuccess": "Chúng tôi đã gửi email cho bạn với hướng dẫn đặt lại mật khẩu",
+    "verify": {
+        "success": "Tài khoản của bạn đã được xác minh",
+        "fail": "Không thể xác minh tài khoản của bạn",
+        "title": "Xác minh tài khoản của bạn"
+    },
+    "navigation": {
+        "manageAccount": "Quản lý tài khoản",
+        "manageAddresses": "Quản lý địa chỉ",
+        "manageOrders": "Quản lý đơn hàng",
+        "logout": "Đăng xuất"
+    },
+    "accountPage": {
+        "title": "Tài khoản của tôi",
+        "lastOrder": {
+            "title": "Đơn hàng cuối",
+            "noOrders": "Bạn chưa có đơn hàng nào",
+            "viewOrder": "Xem đơn hàng",
+            "totalQuantity": "Tổng số lượng",
+            "totalProducts": "Tổng sản phẩm",
+            "totalPrice": "Tổng giá",
+            "orderCode": "Mã đơn hàng",
+            "orderDate": "Ngày đặt hàng"
+        },
+        "detailsForm": {
+            "title": "Chi tiết tài khoản",
+            "changeDetails": "Thay đổi chi tiết",
+            "addressEmail": "Địa chỉ email",
+            "firstName": "Tên",
+            "lastName": "Họ",
+            "phoneNumber": "Số điện thoại",
+            "successMessage": "Chi tiết tài khoản của bạn đã được cập nhật thành công"
+        },
+        "passwordForm": {
+            "title": "Thay đổi mật khẩu",
+            "confirmPassword": "Xác nhận mật khẩu",
+            "oldPassword": "Mật khẩu cũ",
+            "newPassword": "Mật khẩu mới",
+            "newPasswordConfirm": "Xác nhận mật khẩu mới"
+        }
+    },
+    "orderPage": {
+        "title": "Đơn hàng",
+        "backToOrders": "Đi đến Đơn hàng của tôi",
+        "orderCode": "Mã đơn hàng",
+        "items": "Sản phẩm",
+        "shippingAddress": "Địa chỉ giao hàng",
+        "billingAddress": "Địa chỉ thanh toán",
+        "shippingMethod": "Phương thức vận chuyển",
+        "discounts": "Giảm giá",
+        "totalPrice": "Tổng giá",
+        "quantity": "Số lượng",
+        "customerName": "Tên khách hàng",
+        "email": "Email",
+        "phone": "Điện thoại",
+        "orderStatus": "Trạng thái đơn hàng",
+        "fulfillmentMethod": "Phương thức",
+        "trackingCode": "Mã vận đơn"
+    },
+    "ordersPage": {
+        "title": "Đơn hàng của tôi",
+        "loading": "Đang tải đơn hàng...",
+        "orderDate": "Ngày đặt hàng",
+        "orderCode": "Mã đơn hàng",
+        "totalQuantity": "Tổng số lượng",
+        "totalItems": "Tổng sản phẩm",
+        "totalPrice": "Tổng giá",
+        "loadMore": "Tải thêm",
+        "viewOrder": "Xem đơn hàng",
+        "searchOrder": "Tìm kiếm đơn hàng",
+        "lookForOrder": "Tìm kiếm đơn hàng theo mã"
+    },
+    "addressForm": {
+        "title": "Địa chỉ của tôi",
+        "phone": "Điện thoại",
+        "fullName": "Họ và tên",
+        "company": "Công ty",
+        "streetLine1": "Địa chỉ đường",
+        "streetLine2": "Căn hộ, phòng, v.v.",
+        "city": "Thành phố",
+        "countryCode": "Quốc gia",
+        "province": "Tỉnh / Thành phố",
+        "postalCode": "Mã bưu điện",
+        "defaultShippingAddress": "Địa chỉ giao hàng mặc định",
+        "defaultBillingAddress": "Địa chỉ thanh toán mặc định",
+        "cancel": "Hủy",
+        "update": "Cập nhật địa chỉ",
+        "add": "Thêm địa chỉ",
+        "edit": "Chỉnh sửa địa chỉ",
+        "delete": "Xóa địa chỉ",
+        "errors": {
+            "root": {
+                "invalid": "Đã xảy ra lỗi khi gửi biểu mẫu. Vui lòng sửa các lỗi bên dưới",
+                "closeButton": "Đóng"
+            },
+            "phone": {
+                "required": "Điện thoại là bắt buộc"
+            },
+            "fullName": {
+                "required": "Họ và tên là bắt buộc"
+            },
+            "company": {
+                "required": "Công ty là bắt buộc"
+            },
+            "streetLine1": {
+                "required": "Địa chỉ đường là bắt buộc"
+            },
+            "streetLine2": {
+                "required": "Căn hộ, phòng, v.v. là bắt buộc"
+            },
+            "city": {
+                "required": "Thành phố là bắt buộc"
+            },
+            "countryCode": {
+                "required": "Quốc gia là bắt buộc"
+            },
+            "province": {
+                "required": "Tỉnh / Thành phố là bắt buộc"
+            },
+            "postalCode": {
+                "required": "Mã bưu điện là bắt buộc"
+            }
+        }
+    }
+}

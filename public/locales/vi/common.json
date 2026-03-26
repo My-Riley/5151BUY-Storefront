@@ -1,0 +1,191 @@
+{
+    "breadcrumbs": {
+        "home": "Trang chủ"
+    },
+    "announcements-bar": [
+        "MUA SẢN PHẨM TỐT NHẤT",
+        "MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN HÀNG TRÊN $100",
+        "THANH TOÁN AN TOÀN",
+        "CHÍNH SÁCH HOÀN TRẢ 30 NGÀY"
+    ],
+    "shop": "Cửa hàng Demo",
+    "title": "Xin chào",
+    "search-products": "Tìm kiếm sản phẩm",
+    "made-by": "Bản quyền @ 2025 5151BUY Storefront. Giữ mọi quyền.",
+    "select-category": "Chọn danh mục",
+    "cart": "Giỏ hàng",
+    "cart-summary": "Tóm tắt giỏ hàng",
+    "your-cart": "Giỏ hàng của bạn",
+    "items": "sản phẩm",
+    "proceed-to-checkout": "Tiến hành thanh toán",
+    "continue-shopping": "Tiếp tục mua sắm",
+    "price": "Giá",
+    "search-for-best-products": "Tìm kiếm sản phẩm tốt nhất",
+    "discount": "Giảm giá",
+    "discounts-errors": {
+        "coupon-code-invalid": "Không tìm thấy mã giảm giá",
+        "something-went-wrong": "Đã xảy ra lỗi",
+        "enter-code": "Vui lòng nhập mã"
+    },
+    "shipping": "Vận chuyển",
+    "subtotal": "Tạm tính",
+    "total": "Tổng cộng",
+    "coupon-code": "Mã:",
+    "empty-cart": "Giỏ hàng của bạn trống",
+    "remove": "Xóa",
+    "add-to-cart": "Thêm vào giỏ hàng",
+    "buy-now": "Mua ngay",
+    "featured-products": "Sản phẩm nổi bật",
+    "best-collections": "Bộ sưu tập tốt nhất",
+    "commonError": "Đã xảy ra lỗi",
+    "send": "Gửi",
+    "search-results": "Kết quả tìm kiếm cho:",
+    "search-results-header": "Kết quả tìm kiếm",
+    "search-results-total": "Xem {{totalItems}} kết quả cho <1>{{searchQuery}}</1>",
+    "search-query-to-short": "Từ khóa tìm kiếm phải có ít nhất 3 ký tự",
+    "search-results-no-results": "Không có kết quả cho <1>{{searchQuery}}</1>",
+    "search-results-loading": "Đang tải kết quả tìm kiếm...",
+    "popular-searches-heading": "Tìm kiếm phổ biến",
+    "cart-empty": "Giỏ hàng của bạn trống",
+    "select-options": "Vui lòng chọn tùy chọn",
+    "shipping-protection": {
+        "title": "Bảo vệ vận chuyển",
+        "subtitle": "Từ Hư hỏng, Mất mát & Trộm cắp cho {{value}}"
+    },
+    "navigation": {
+        "manageAccount": "Quản lý tài khoản",
+        "manageAddresses": "Quản lý địa chỉ",
+        "manageOrders": "Quản lý đơn hàng",
+        "logout": "Đăng xuất"
+    },
+    "orderStates": {
+        "Created": "Đã tạo",
+        "Draft": "Bản nháp",
+        "AddingItems": "Đang thêm sản phẩm",
+        "Cancelled": "Đã hủy",
+        "ArrangingPayment": "Đang sắp xếp thanh toán",
+        "PaymentAuthorized": "Thanh toán đã được ủy quyền",
+        "PaymentSettled": "Thanh toán đã được giải quyết",
+        "PartiallyShipped": "Đã gửi một phần",
+        "Shipped": "Đã gửi",
+        "PartiallyDelivered": "Đã giao một phần",
+        "Delivered": "Đã giao",
+        "Modifying": "Đang sửa đổi",
+        "ArrangingAdditionalPayment": "Thanh toán bổ sung"
+    },
+    "paymentStates": {
+        "Authorized": "Đã ủy quyền",
+        "Settled": "Đã giải quyết",
+        "Declined": "Đã từ chối"
+    },
+    "notifyMe": {
+        "invalidEmail": "Vui lòng nhập email hợp lệ",
+        "backendError": "Không thể đăng ký, vui lòng thử lại sau",
+        "placeholder": "Thông báo cho tôi"
+    },
+    "errors": {
+        "clearErrors": "Xóa lỗi",
+        "backend": {
+            "UNKNOWN_ERROR": "Lỗi không xác định",
+            "NATIVE_AUTH_STRATEGY_ERROR": "Lỗi chiến lược xác thực gốc",
+            "INVALID_CREDENTIALS_ERROR": "Thông tin đăng nhập không hợp lệ",
+            "ORDER_STATE_TRANSITION_ERROR": "Lỗi chuyển đổi trạng thái đơn hàng",
+            "ORDER_INTERCEPTOR_ERROR": "Lỗi trình chặn đơn hàng",
+            "EMAIL_ADDRESS_CONFLICT_ERROR": "Lỗi xung đột địa chỉ email",
+            "GUEST_CHECKOUT_ERROR": "Lỗi thanh toán khách",
+            "ORDER_LIMIT_ERROR": "Lỗi giới hạn đơn hàng",
+            "NEGATIVE_QUANTITY_ERROR": "Lỗi số lượng âm",
+            "INSUFFICIENT_STOCK_ERROR": "Lỗi hàng tồn kho không đủ",
+            "COUPON_CODE_INVALID_ERROR": "Lỗi mã giảm giá không hợp lệ",
+            "COUPON_CODE_EXPIRED_ERROR": "Lỗi mã giảm giá đã hết hạn",
+            "COUPON_CODE_LIMIT_ERROR": "Lỗi giới hạn mã giảm giá",
+            "ORDER_MODIFICATION_ERROR": "Lỗi sửa đổi đơn hàng",
+            "INELIGIBLE_SHIPPING_METHOD_ERROR": "Lỗi phương thức vận chuyển không đủ điều kiện",
+            "NO_ACTIVE_ORDER_ERROR": "Lỗi không có đơn hàng đang hoạt động",
+            "ORDER_PAYMENT_STATE_ERROR": "Lỗi trạng thái thanh toán đơn hàng",
+            "INELIGIBLE_PAYMENT_METHOD_ERROR": "Lỗi phương thức thanh toán không đủ điều kiện",
+            "PAYMENT_FAILED_ERROR": "Lỗi thanh toán thất bại",
+            "PAYMENT_DECLINED_ERROR": "Lỗi thanh toán bị từ chối",
+            "ALREADY_LOGGED_IN_ERROR": "Lỗi đã đăng nhập",
+            "MISSING_PASSWORD_ERROR": "Lỗi thiếu mật khẩu",
+            "PASSWORD_VALIDATION_ERROR": "Lỗi xác thực mật khẩu",
+            "PASSWORD_ALREADY_SET_ERROR": "Lỗi mật khẩu đã được đặt",
+            "VERIFICATION_TOKEN_INVALID_ERROR": "Lỗi token xác minh không hợp lệ",
+            "VERIFICATION_TOKEN_EXPIRED_ERROR": "Lỗi token xác minh đã hết hạn",
+            "IDENTIFIER_CHANGE_TOKEN_INVALID_ERROR": "Lỗi token thay đổi định danh không hợp lệ",
+            "IDENTIFIER_CHANGE_TOKEN_EXPIRED_ERROR": "Lỗi token thay đổi định danh đã hết hạn",
+            "PASSWORD_RESET_TOKEN_INVALID_ERROR": "Lỗi token đặt lại mật khẩu không hợp lệ",
+            "PASSWORD_RESET_TOKEN_EXPIRED_ERROR": "Lỗi token đặt lại mật khẩu đã hết hạn",
+            "NOT_VERIFIED_ERROR": "Lỗi chưa được xác minh"
+        },
+        "email": {
+            "required": "Email là bắt buộc",
+            "invalid": "Email không hợp lệ"
+        },
+        "password": {
+            "required": "Mật khẩu là bắt buộc",
+            "minLength": "Mật khẩu phải có ít nhất 8 ký tự",
+            "maxLength": "Mật khẩu không được quá 25 ký tự",
+            "mustDifferent": "Mật khẩu phải khác với mật khẩu hiện tại"
+        },
+        "confirmPassword": {
+            "required": "Xác nhận mật khẩu là bắt buộc",
+            "mustMatch": "Mật khẩu phải khớp"
+        },
+        "firstName": {
+            "required": "Tên là bắt buộc"
+        },
+        "lastName": {
+            "required": "Họ là bắt buộc"
+        },
+        "phoneNumber": {
+            "required": "Số điện thoại là bắt buộc"
+        }
+    },
+    "footer": {
+        "notify": {
+            "header": "Hãy luôn thời trang!",
+            "paragraph": "Tham gia bản tin của chúng tôi để nhận ưu đãi độc quyền & mẹo thời trang",
+            "placeholder": "email@example.com",
+            "alert": "Đã thông báo!"
+        },
+        "contact": {
+            "title": "Liên hệ với chúng tôi",
+            "description": "Cảm ơn bạn đã quan tâm! Tính năng đăng ký sắp ra mắt. Vui lòng liên hệ \nchúng tôi qua:",
+            "email": "Email",
+            "phone": "Điện thoại"
+        },
+        "sections": [
+            {
+                "header": "Thời trang nữ",
+                "linksTitles": ["Váy đầm", "Áo"]
+            },
+            {
+                "header": "Phong cách nam",
+                "linksTitles": ["Áo sơ mi", "Quần"]
+            },
+            {
+                "header": "Phụ kiện",
+                "linksTitles": ["Túi xách", "Giày dép"]
+            }
+        ],
+        "law": [
+            { "name": "Về chúng tôi", "href": "/about" },
+            { "name": "Chính sách bảo mật", "href": "/privacy" },
+            { "name": "Điều khoản & điều kiện", "href": "/terms" }
+        ]
+    },
+    "picker": {
+        "ship-to-country": "Giao hàng đến quốc gia",
+        "change-language": "Thay đổi ngôn ngữ",
+        "save": "Lưu",
+        "cancel": "Hủy",
+        "detected": "Chúng tôi đã phát hiện vị trí của bạn là <1>{{country}}</1>, bạn có muốn tiếp tục với các tùy chọn đã chọn không?",
+        "countries": {
+            "us": "Hoa Kỳ",
+            "cn": "Trung Quốc",
+            "vn": "Việt Nam"
+        }
+    }
+}
+

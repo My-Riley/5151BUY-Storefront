@@ -1,0 +1,232 @@
+{
+    "seoTitles": {
+        "checkout": "结账",
+        "payment": "付款",
+        "confirmation": "确认"
+    },
+    "steps": {
+        "cart": "购物车",
+        "shipping": "配送",
+        "payment": "付款",
+        "confirmation": "确认"
+    },
+    "orderForm": {
+        "emptyCart": "您的购物车是空的",
+        "emptyCartDescription": "您的购物车中没有商品。点击<1>这里</1>继续购物。",
+        "whatAccountGives": "账户让您可以访问订单历史和状态。还允许您更改个人数据和地址。",
+        "createAccount": "创建账户？",
+        "password": "密码",
+        "confirmPassword": "确认密码",
+        "shippingDifferentThanBilling": "配送地址是否与账单地址不同？",
+        "userNeedInvoice": "您需要发票吗？",
+        "orderSummary": "订单摘要",
+        "contactInfo": "联系信息",
+        "emailAddress": "电子邮件地址",
+        "firstName": "名字",
+        "lastName": "姓氏",
+        "phone": "电话",
+        "shippingInfo": "配送信息",
+        "billingInfo": "账单信息",
+        "NIP": "税号",
+        "fullName": "全名",
+        "company": "公司",
+        "individual": "个人",
+        "streetLine1": "街道地址",
+        "streetLine2": "公寓、套房等",
+        "city": "城市",
+        "countryCode": "国家",
+        "province": "州/省",
+        "postalCode": "邮政编码",
+        "continueToPayment": "继续付款",
+        "continueShopping": "继续购物",
+        "regulations": "我接受<1>规定</1>。",
+        "terms": "我接受<1>条款和条件</1>。",
+        "fillBillingInfo": "填写账单信息以查看配送选项",
+        "fillShippingInfo": "填写配送信息以查看配送选项",
+        "loadingShippingMethods": "正在加载配送方式...",
+        "noShippingMethodsAvailable": "此地址没有可用的配送方式",
+        "placeholders": {
+            "emailAddress": "电子邮件地址",
+            "firstName": "名字",
+            "lastName": "姓氏",
+            "phoneNumber": "电话号码",
+            "phone": "电话",
+            "fullName": "全名",
+            "company": "公司",
+            "streetLine1": "街道地址",
+            "streetLine2": "公寓、套房等",
+            "city": "城市",
+            "countryCode": "国家",
+            "province": "州/省",
+            "postalCode": "邮政编码",
+            "NIP": "税号",
+            "password": "密码",
+            "confirmPassword": "确认密码"
+        },
+        "errors": {
+            "root": {
+                "invalid": "发送表单时发生错误。请更正以下错误",
+                "closeButton": "关闭"
+            },
+            "emailAddress": {
+                "required": "电子邮件地址是必需的",
+                "email": "电子邮件地址无效"
+            },
+            "firstName": {
+                "required": "名字是必需的"
+            },
+            "lastName": {
+                "required": "姓氏是必需的"
+            },
+            "phone": {
+                "required": "电话是必需的"
+            },
+            "fullName": {
+                "required": "全名是必需的"
+            },
+            "company": {
+                "required": "公司是必需的"
+            },
+            "streetLine1": {
+                "required": "街道地址是必需的"
+            },
+            "streetLine2": {
+                "required": "公寓、套房等是必需的"
+            },
+            "city": {
+                "required": "城市是必需的"
+            },
+            "countryCode": {
+                "required": "国家是必需的"
+            },
+            "province": {
+                "required": "州/省是必需的"
+            },
+            "postalCode": {
+                "required": "邮政编码是必需的"
+            },
+            "terms": {
+                "required": "条款和条件是必需的"
+            },
+            "regulations": {
+                "required": "规定是必需的"
+            },
+            "NIP": {
+                "required": "税号是必需的"
+            },
+            "password": {
+                "required": "密码是必需的"
+            },
+            "confirmPassword": {
+                "required": "确认密码是必需的",
+                "notMatch": "密码不匹配"
+            }
+        }
+    },
+    "orderSummary": {
+        "title": "订单摘要",
+        "subtotal": "小计",
+        "discount": "折扣",
+        "shipping": "运费",
+        "total": "总计",
+        "quantity": "数量",
+        "remove": "移除",
+        "customerAlsoBought": {
+            "title": "客户还购买了",
+            "addToOrder": "添加到订单"
+        },
+        "YMAL": {
+            "title": "您可能还喜欢",
+            "addToCart": "加入购物车"
+        }
+    },
+    "deliveryMethod": {
+        "title": "配送方式",
+        "required": "*(需要选择一种配送方式)",
+        "errors": {
+            "required": "配送方式是必需的"
+        }
+    },
+    "paymentMethod": {
+        "title": "选择付款方式",
+        "submit": "提交付款",
+        "back": "返回",
+        "notAvailable": "默认付款方式不可用",
+        "success": "返回成功",
+        "error": "返回错误",
+        "selectToContinue": "选择付款方式以继续",
+        "decline": "返回被拒绝",
+        "dummyMethods": {
+            "success": "虚拟付款成功",
+            "error": "虚拟付款错误",
+            "decline": "虚拟付款被拒绝"
+        },
+        "braintree": {
+            "title": "付款信息",
+            "loading": "正在加载付款表单...",
+            "selectToContinue": "请输入您的付款信息以继续"
+        },
+        "stripe": {
+            "title": "付款信息",
+            "loading": "正在加载付款表单...",
+            "selectToContinue": "请输入您的付款信息以继续"
+        }
+    },
+    "paymentPage": {
+        "finalizeOrder": "完成您的订单",
+        "returning": "返回中...",
+        "secureCheckout": "安全结账",
+        "selectPaymentMethod": "选择付款方式",
+        "creditCard": "信用卡",
+        "paySecurely": "使用Visa、Mastercard安全支付",
+        "paypal": "PayPal",
+        "fastSecureCheckout": "快速安全结账",
+        "alipay": "支付宝",
+        "alipayDescription": "使用支付宝支付 - 中国领先的支付平台",
+        "wechatpay": "微信支付",
+        "wechatpayDescription": "使用微信支付 - 中国流行的移动支付平台",
+        "securePayment": "安全支付",
+        "paymentSetupFailed": "支付设置失败",
+        "tryAgain": "重试",
+        "cardDetails": "卡片详情 (Stripe)",
+        "cardNumber": "卡号",
+        "expiry": "有效期",
+        "cvc": "安全码",
+        "saveCard": "保存卡片以供将来购买",
+        "processing": "处理中...",
+        "pay": "支付",
+        "continueToPaypal": "继续到PayPal",
+        "paypalRedirect": "您将被重定向到PayPal以完成购买。",
+        "continueToAlipay": "继续到支付宝",
+        "alipayRedirect": "您将被重定向到支付宝以完成购买。",
+        "alipayRedirectNote": "请在支付宝页面完成支付",
+        "continueToWechatpay": "继续到微信支付",
+        "wechatpayRedirect": "您将被重定向到微信支付以完成购买。",
+        "wechatpayRedirectNote": "使用微信扫描二维码完成支付",
+        "selectedPaymentMethod": "已选择的付款方式：",
+        "redirectToComplete": "您将被重定向以完成购买。",
+        "continue": "继续",
+        "paymentsSecure": "支付安全且加密",
+        "errors": {
+            "cardNumberIncomplete": "您的卡号不完整。",
+            "expiryIncomplete": "您的卡片有效期不完整。",
+            "cvcIncomplete": "您的卡片安全码不完整。",
+            "paymentFailed": "支付失败",
+            "sessionExpired": "支付会话已过期。正在刷新支付会话...",
+            "processing": "正在处理支付。请稍候...",
+            "processingFailed": "支付处理失败",
+            "paypalNotFound": "未找到PayPal付款方式",
+            "alipayNotFound": "未找到支付宝付款方式",
+            "wechatpayNotFound": "未找到微信支付付款方式",
+            "unableToComplete": "无法完成支付。请重试或选择其他付款方式。",
+            "unableToProcess": "无法处理支付。请重试。",
+            "unableToReturn": "无法返回结账页面。请重试。"
+        }
+    },
+    "confirmation": {
+        "orderReceived": "您的订单<1>{{code}}</1>已收到",
+        "orderCancelled": "您的订单<1>{{code}}</1>已取消",
+        "orderNotFound": "未找到订单"
+    }
+}
+

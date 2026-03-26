@@ -1,0 +1,14 @@
+{
+    "search-results": "搜索结果",
+    "filters": "筛选",
+    "sort-by": "排序",
+    "sort-keys": {
+        "title": "标题",
+        "price": "价格"
+    },
+    "sort-directions": {
+        "ASC": "从低到高",
+        "DESC": "从高到低"
+    }
+}
+

@@ -1,0 +1,193 @@
+{
+    "breadcrumbs": {
+        "home": "首页"
+    },
+    "announcements-bar": [
+        "选购优质产品",
+        "订单满$100免运费",
+        "安全支付",
+        "30天退换政策"
+    ],
+    "shop": "演示商店",
+    "title": "您好",
+    "search-products": "搜索商品",
+    "made-by": "版权所有 @ 2025 5151BUY Storefront 保留所有权利",
+    "select-category": "选择分类",
+    "cart": "购物车",
+    "cart-summary": "购物车摘要",
+    "your-cart": "您的购物车",
+    "items": "件商品",
+    "proceed-to-checkout": "去结算",
+    "continue-shopping": "继续购物",
+    "price": "价格",
+    "search-for-best-products": "搜索优质商品",
+    "discount": "折扣",
+    "discounts-errors": {
+        "coupon-code-invalid": "找不到该优惠码",
+        "something-went-wrong": "出现了一些问题",
+        "enter-code": "请输入优惠码"
+    },
+    "shipping": "运费",
+    "subtotal": "小计",
+    "total": "总计",
+    "coupon-code": "优惠码:",
+    "empty-cart": "您的购物车是空的",
+    "remove": "移除",
+    "add-to-cart": "加入购物车",
+    "buy-now": "立即购买",
+    "featured-products": "精选商品",
+    "best-collections": "热门系列",
+    "commonError": "出现了一些问题",
+    "send": "发送",
+    "search-results": "搜索结果:",
+    "search-results-header": "搜索结果",
+    "search-results-total": "查看<1>{{searchQuery}}</1>的{{totalItems}}个结果",
+    "search-query-to-short": "搜索关键词至少需要3个字符",
+    "search-results-no-results": "没有找到<1>{{searchQuery}}</1>的结果",
+    "search-results-loading": "正在加载搜索结果...",
+    "popular-searches-heading": "热门搜索",
+    "cart-empty": "您的购物车是空的",
+    "select-options": "请选择选项",
+    "shipping-protection": {
+        "title": "运输保护",
+        "subtitle": "防止损坏、丢失和盗窃，价值{{value}}"
+    },
+    "navigation": {
+        "manageAccount": "管理账户",
+        "manageAddresses": "管理地址",
+        "manageOrders": "管理订单",
+        "logout": "退出登录"
+    },
+    "orderStates": {
+        "Created": "已创建",
+        "Draft": "草稿",
+        "AddingItems": "添加商品中",
+        "Cancelled": "已取消",
+        "ArrangingPayment": "安排付款",
+        "PaymentAuthorized": "付款已授权",
+        "PaymentSettled": "付款已完成",
+        "PartiallyShipped": "部分发货",
+        "Shipped": "已发货",
+        "PartiallyDelivered": "部分送达",
+        "Delivered": "已送达",
+        "Modifying": "修改中",
+        "ArrangingAdditionalPayment": "额外付款"
+    },
+    "paymentStates": {
+        "Authorized": "已授权",
+        "Settled": "已完成",
+        "Declined": "已拒绝"
+    },
+    "notifyMe": {
+        "invalidEmail": "请输入有效的电子邮件",
+        "backendError": "无法订阅，请稍后再试",
+        "placeholder": "通知我"
+    },
+    "errors": {
+        "clearErrors": "清除错误",
+        "backend": {
+            "UNKNOWN_ERROR": "未知错误",
+            "NATIVE_AUTH_STRATEGY_ERROR": "本地认证策略错误",
+            "INVALID_CREDENTIALS_ERROR": "无效凭证",
+            "ORDER_STATE_TRANSITION_ERROR": "订单状态转换错误",
+            "EMAIL_ADDRESS_CONFLICT_ERROR": "电子邮件地址冲突错误",
+            "GUEST_CHECKOUT_ERROR": "访客结账错误",
+            "ORDER_LIMIT_ERROR": "订单限制错误",
+            "NEGATIVE_QUANTITY_ERROR": "负数量错误",
+            "INSUFFICIENT_STOCK_ERROR": "库存不足错误",
+            "COUPON_CODE_INVALID_ERROR": "优惠码无效错误",
+            "COUPON_CODE_EXPIRED_ERROR": "优惠码已过期错误",
+            "COUPON_CODE_LIMIT_ERROR": "优惠码限制错误",
+            "ORDER_MODIFICATION_ERROR": "订单修改错误",
+            "INELIGIBLE_SHIPPING_METHOD_ERROR": "不符合条件的配送方式错误",
+            "NO_ACTIVE_ORDER_ERROR": "没有活跃订单错误",
+            "ORDER_INTERCEPTOR_ERROR": "订单拦截器错误",
+            "ORDER_PAYMENT_STATE_ERROR": "订单付款状态错误",
+            "INELIGIBLE_PAYMENT_METHOD_ERROR": "不符合条件的付款方式错误",
+            "PAYMENT_FAILED_ERROR": "付款失败错误",
+            "PAYMENT_DECLINED_ERROR": "付款被拒绝错误",
+            "ALREADY_LOGGED_IN_ERROR": "已登录错误",
+            "MISSING_PASSWORD_ERROR": "缺少密码错误",
+            "PASSWORD_VALIDATION_ERROR": "密码验证错误",
+            "PASSWORD_ALREADY_SET_ERROR": "密码已设置错误",
+            "VERIFICATION_TOKEN_INVALID_ERROR": "验证令牌无效错误",
+            "VERIFICATION_TOKEN_EXPIRED_ERROR": "验证令牌已过期错误",
+            "IDENTIFIER_CHANGE_TOKEN_INVALID_ERROR": "标识符更改令牌无效错误",
+            "IDENTIFIER_CHANGE_TOKEN_EXPIRED_ERROR": "标识符更改令牌已过期错误",
+            "PASSWORD_RESET_TOKEN_INVALID_ERROR": "密码重置令牌无效错误",
+            "PASSWORD_RESET_TOKEN_EXPIRED_ERROR": "密码重置令牌已过期错误",
+            "NOT_VERIFIED_ERROR": "未验证错误"
+        },
+        "email": {
+            "required": "电子邮件是必需的",
+            "invalid": "电子邮件无效"
+        },
+        "password": {
+            "required": "密码是必需的",
+            "minLength": "密码至少需要8个字符",
+            "maxLength": "密码不能超过25个字符",
+            "mustDifferent": "密码必须与当前密码不同"
+        },
+        "confirmPassword": {
+            "required": "确认密码是必需的",
+            "mustMatch": "密码必须匹配"
+        },
+        "firstName": {
+            "required": "名字是必需的"
+        },
+        "lastName": {
+            "required": "姓氏是必需的"
+        },
+        "phoneNumber": {
+            "required": "电话号码是必需的"
+        }
+    },
+    "footer": {
+        "notify": {
+            "header": "时尚穿搭!",
+            "paragraph": "订阅我们的新闻通讯，获取独家优惠和时尚穿搭技巧",
+            "placeholder": "email@example.com",
+            "alert": "已通知!"
+        },
+        "contact": {
+            "title": "联系我们",
+            "description": "感谢您的关注！订阅功能即将推出，请通过以下方式联系我们：",
+            "email": "邮箱",
+            "phone": "电话",
+            "emailAddress": "info@5151buy.com",
+            "phoneNumber": "+86 177 3222 3305"
+        },
+        "sections": [
+            {
+                "header": "时尚女装",
+                "linksTitles": ["连衣裙", "上衣"]
+            },
+            {
+                "header": "潮流男装",
+                "linksTitles": ["衬衫", "裤装"]
+            },
+            {
+                "header": "配饰精选",
+                "linksTitles": ["包包", "鞋履"]
+            }
+        ],
+        "law": [
+            { "name": "关于我们", "href": "/about" },
+            { "name": "隐私政策", "href": "/privacy" },
+            { "name": "条款与条件", "href": "/terms" }
+        ]
+    },
+    "picker": {
+        "ship-to-country": "配送至国家",
+        "change-language": "更改语言",
+        "save": "保存",
+        "cancel": "取消",
+        "detected": "我们检测到您的位置是<1>{{country}}</1>，是否继续使用所选选项？",
+        "countries": {
+            "us": "美国",
+            "cn": "中国",
+            "vn": "越南"
+        }
+    }
+}
+

@@ -1,0 +1,232 @@
+{
+    "seoTitles": {
+        "checkout": "Thanh toán",
+        "payment": "Thanh toán",
+        "confirmation": "Xác nhận"
+    },
+    "steps": {
+        "cart": "Giỏ hàng",
+        "shipping": "Vận chuyển",
+        "payment": "Thanh toán",
+        "confirmation": "Xác nhận"
+    },
+    "orderForm": {
+        "emptyCart": "Giỏ hàng của bạn trống",
+        "emptyCartDescription": "Bạn không có sản phẩm nào trong giỏ hàng. Nhấp <1>vào đây</1> để tiếp tục mua sắm.",
+        "whatAccountGives": "Tài khoản cho phép bạn truy cập lịch sử và trạng thái đơn hàng. Nó cũng cho phép bạn thay đổi dữ liệu cá nhân và địa chỉ.",
+        "createAccount": "Tạo tài khoản?",
+        "password": "Mật khẩu",
+        "confirmPassword": "Xác nhận mật khẩu",
+        "shippingDifferentThanBilling": "Địa chỉ giao hàng có khác với địa chỉ thanh toán không?",
+        "userNeedInvoice": "Bạn có cần hóa đơn không?",
+        "orderSummary": "Tóm tắt đơn hàng",
+        "contactInfo": "Thông tin liên hệ",
+        "emailAddress": "Địa chỉ email",
+        "firstName": "Tên",
+        "lastName": "Họ",
+        "phone": "Điện thoại",
+        "shippingInfo": "Thông tin vận chuyển",
+        "billingInfo": "Thông tin thanh toán",
+        "NIP": "NIP",
+        "fullName": "Họ và tên",
+        "company": "Công ty",
+        "individual": "Cá nhân",
+        "streetLine1": "Địa chỉ đường",
+        "streetLine2": "Căn hộ, phòng, v.v.",
+        "city": "Thành phố",
+        "countryCode": "Quốc gia",
+        "province": "Tỉnh / Thành phố",
+        "postalCode": "Mã bưu điện",
+        "continueToPayment": "Tiếp tục thanh toán",
+        "continueShopping": "Tiếp tục mua sắm",
+        "regulations": "Tôi chấp nhận <1>quy định</1>.",
+        "terms": "Tôi chấp nhận <1>điều khoản và điều kiện</1>.",
+        "fillBillingInfo": "Điền thông tin thanh toán để xem tùy chọn vận chuyển",
+        "fillShippingInfo": "Điền thông tin vận chuyển để xem tùy chọn vận chuyển",
+        "loadingShippingMethods": "Đang tải phương thức vận chuyển...",
+        "noShippingMethodsAvailable": "Không có phương thức vận chuyển nào cho địa chỉ này",
+        "placeholders": {
+            "emailAddress": "Địa chỉ email",
+            "firstName": "Tên",
+            "lastName": "Họ",
+            "phoneNumber": "Số điện thoại",
+            "phone": "Điện thoại",
+            "fullName": "Họ và tên",
+            "company": "Công ty",
+            "streetLine1": "Địa chỉ đường",
+            "streetLine2": "Căn hộ, phòng, v.v.",
+            "city": "Thành phố",
+            "countryCode": "Quốc gia",
+            "province": "Tỉnh / Thành phố",
+            "postalCode": "Mã bưu điện",
+            "NIP": "NIP",
+            "password": "Mật khẩu",
+            "confirmPassword": "Xác nhận mật khẩu"
+        },
+        "errors": {
+            "root": {
+                "invalid": "Đã xảy ra lỗi khi gửi biểu mẫu. Vui lòng sửa các lỗi bên dưới",
+                "closeButton": "Đóng"
+            },
+            "emailAddress": {
+                "required": "Địa chỉ email là bắt buộc",
+                "email": "Địa chỉ email không hợp lệ"
+            },
+            "firstName": {
+                "required": "Tên là bắt buộc"
+            },
+            "lastName": {
+                "required": "Họ là bắt buộc"
+            },
+            "phone": {
+                "required": "Điện thoại là bắt buộc"
+            },
+            "fullName": {
+                "required": "Họ và tên là bắt buộc"
+            },
+            "company": {
+                "required": "Công ty là bắt buộc"
+            },
+            "streetLine1": {
+                "required": "Địa chỉ đường là bắt buộc"
+            },
+            "streetLine2": {
+                "required": "Căn hộ, phòng, v.v. là bắt buộc"
+            },
+            "city": {
+                "required": "Thành phố là bắt buộc"
+            },
+            "countryCode": {
+                "required": "Quốc gia là bắt buộc"
+            },
+            "province": {
+                "required": "Tỉnh / Thành phố là bắt buộc"
+            },
+            "postalCode": {
+                "required": "Mã bưu điện là bắt buộc"
+            },
+            "terms": {
+                "required": "Điều khoản và điều kiện là bắt buộc"
+            },
+            "regulations": {
+                "required": "Quy định là bắt buộc"
+            },
+            "NIP": {
+                "required": "NIP là bắt buộc"
+            },
+            "password": {
+                "required": "Mật khẩu là bắt buộc"
+            },
+            "confirmPassword": {
+                "required": "Xác nhận mật khẩu là bắt buộc",
+                "notMatch": "Mật khẩu không khớp"
+            }
+        }
+    },
+    "orderSummary": {
+        "title": "Tóm tắt đơn hàng",
+        "subtotal": "Tạm tính",
+        "discount": "Giảm giá",
+        "shipping": "Vận chuyển",
+        "total": "Tổng cộng",
+        "quantity": "Số lượng",
+        "remove": "Xóa",
+        "customerAlsoBought": {
+            "title": "Khách hàng cũng đã mua",
+            "addToOrder": "Thêm vào đơn hàng"
+        },
+        "YMAL": {
+            "title": "Bạn cũng có thể thích",
+            "addToCart": "Thêm vào giỏ hàng"
+        }
+    },
+    "deliveryMethod": {
+        "title": "Phương thức giao hàng",
+        "required": "*(Một trong các phương thức giao hàng là bắt buộc)",
+        "errors": {
+            "required": "Phương thức giao hàng là bắt buộc"
+        }
+    },
+    "paymentMethod": {
+        "title": "Chọn phương thức thanh toán",
+        "submit": "Gửi thanh toán",
+        "back": "Quay lại",
+        "notAvailable": "Phương thức thanh toán mặc định không khả dụng",
+        "success": "Trả về thành công",
+        "error": "Trả về lỗi",
+        "selectToContinue": "Chọn phương thức thanh toán để tiếp tục",
+        "decline": "Trả về từ chối",
+        "dummyMethods": {
+            "success": "Thanh toán giả thành công",
+            "error": "Lỗi thanh toán giả",
+            "decline": "Từ chối thanh toán giả"
+        },
+        "braintree": {
+            "title": "Thông tin thanh toán",
+            "loading": "Đang tải biểu mẫu thanh toán...",
+            "selectToContinue": "Vui lòng nhập thông tin thanh toán của bạn để tiếp tục"
+        },
+        "stripe": {
+            "title": "Thông tin thanh toán",
+            "loading": "Đang tải biểu mẫu thanh toán...",
+            "selectToContinue": "Vui lòng nhập thông tin thanh toán của bạn để tiếp tục"
+        }
+    },
+    "paymentPage": {
+        "finalizeOrder": "Hoàn tất đơn hàng của bạn",
+        "returning": "Đang quay lại...",
+        "secureCheckout": "Thanh toán an toàn",
+        "selectPaymentMethod": "Chọn phương thức thanh toán",
+        "creditCard": "Thẻ tín dụng",
+        "paySecurely": "Thanh toán an toàn với Visa, Mastercard",
+        "paypal": "PayPal",
+        "fastSecureCheckout": "Thanh toán nhanh và an toàn",
+        "alipay": "Alipay",
+        "alipayDescription": "Thanh toán bằng Alipay - Nền tảng thanh toán hàng đầu Trung Quốc",
+        "wechatpay": "WeChat Pay",
+        "wechatpayDescription": "Thanh toán bằng WeChat Pay - Nền tảng thanh toán di động phổ biến tại Trung Quốc",
+        "securePayment": "Thanh toán an toàn",
+        "paymentSetupFailed": "Thiết lập thanh toán thất bại",
+        "tryAgain": "Thử lại",
+        "cardDetails": "Chi tiết thẻ (Stripe)",
+        "cardNumber": "Số thẻ",
+        "expiry": "Ngày hết hạn",
+        "cvc": "Mã bảo mật",
+        "saveCard": "Lưu thẻ cho các lần mua sau",
+        "processing": "Đang xử lý...",
+        "pay": "Thanh toán",
+        "continueToPaypal": "TIẾP TỤC ĐẾN PAYPAL",
+        "paypalRedirect": "Bạn sẽ được chuyển hướng đến PayPal để hoàn tất việc mua hàng.",
+        "continueToAlipay": "TIẾP TỤC ĐẾN ALIPAY",
+        "alipayRedirect": "Bạn sẽ được chuyển hướng đến Alipay để hoàn tất việc mua hàng.",
+        "alipayRedirectNote": "Vui lòng hoàn tất thanh toán trên trang Alipay",
+        "continueToWechatpay": "TIẾP TỤC ĐẾN WECHAT PAY",
+        "wechatpayRedirect": "Bạn sẽ được chuyển hướng đến WeChat Pay để hoàn tất việc mua hàng.",
+        "wechatpayRedirectNote": "Quét mã QR bằng WeChat để hoàn tất thanh toán",
+        "selectedPaymentMethod": "Phương thức thanh toán đã chọn:",
+        "redirectToComplete": "Bạn sẽ được chuyển hướng để hoàn tất việc mua hàng.",
+        "continue": "Tiếp tục",
+        "paymentsSecure": "Thanh toán được bảo mật và mã hóa",
+        "errors": {
+            "cardNumberIncomplete": "Số thẻ của bạn chưa đầy đủ.",
+            "expiryIncomplete": "Ngày hết hạn thẻ của bạn chưa đầy đủ.",
+            "cvcIncomplete": "Mã bảo mật thẻ của bạn chưa đầy đủ.",
+            "paymentFailed": "Thanh toán thất bại",
+            "sessionExpired": "Phiên thanh toán đã hết hạn. Đang làm mới phiên thanh toán...",
+            "processing": "Đang xử lý thanh toán. Vui lòng đợi...",
+            "processingFailed": "Xử lý thanh toán thất bại",
+            "paypalNotFound": "Không tìm thấy phương thức thanh toán PayPal",
+            "alipayNotFound": "Không tìm thấy phương thức thanh toán Alipay",
+            "wechatpayNotFound": "Không tìm thấy phương thức thanh toán WeChat Pay",
+            "unableToComplete": "Không thể hoàn tất thanh toán. Vui lòng thử lại hoặc chọn phương thức thanh toán khác.",
+            "unableToProcess": "Không thể xử lý thanh toán. Vui lòng thử lại.",
+            "unableToReturn": "Không thể quay lại trang thanh toán. Vui lòng thử lại."
+        }
+    },
+    "confirmation": {
+        "orderReceived": "Đơn hàng <1>{{code}}</1> của bạn đã được nhận",
+        "orderCancelled": "Đơn hàng <1>{{code}}</1> của bạn đã bị hủy",
+        "orderNotFound": "Không tìm thấy đơn hàng"
+    }
+}
+

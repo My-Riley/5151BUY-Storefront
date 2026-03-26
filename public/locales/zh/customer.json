@@ -1,0 +1,152 @@
+{
+    "home": "首页",
+    "signIn": "登录",
+    "signInTitle": "登录您的账户",
+    "signUp": "注册",
+    "signUpTitle": "创建新账户",
+    "signOut": "退出登录",
+    "resetPasswordTitle": "重置您的密码",
+    "addressesPageTitle": "地址",
+    "or": "或",
+    "signInWithGoogle": "使用Google登录",
+    "username": "用户名",
+    "password": "密码",
+    "rememberMe": "记住我",
+    "confirmPassword": "确认密码",
+    "forgotPassword": "忘记密码？",
+    "forgotPasswordTitle": "重置您的密码",
+    "email": "电子邮件地址",
+    "newPassword": "新密码",
+    "confirmNewPassword": "确认新密码",
+    "resetPassword": "重置密码",
+    "setPasswordTitle": "设置您的密码",
+    "setPasswordInstruction": "请为您的账户设置密码",
+    "setPassword": "设置密码",
+    "passwordSet": "密码已设置",
+    "passwordSetSuccess": "您的密码已成功设置",
+    "signUpSuccess": "您已成功注册，请检查您的电子邮件以验证您的账户",
+    "forgotPasswordSuccess": "我们已向您发送了一封包含重置密码说明的电子邮件",
+    "verify": {
+        "success": "您的账户已验证",
+        "fail": "无法验证您的账户",
+        "title": "验证您的账户"
+    },
+    "navigation": {
+        "manageAccount": "管理账户",
+        "manageAddresses": "管理地址",
+        "manageOrders": "管理订单",
+        "logout": "退出登录"
+    },
+    "accountPage": {
+        "title": "我的账户",
+        "lastOrder": {
+            "title": "最近订单",
+            "noOrders": "您还没有订单",
+            "viewOrder": "查看订单",
+            "totalQuantity": "总数量",
+            "totalProducts": "总产品",
+            "totalPrice": "总价格",
+            "orderCode": "订单编号",
+            "orderDate": "订单日期"
+        },
+        "detailsForm": {
+            "title": "账户详情",
+            "changeDetails": "更改详情",
+            "addressEmail": "地址电子邮件",
+            "firstName": "名字",
+            "lastName": "姓氏",
+            "phoneNumber": "电话号码",
+            "successMessage": "您的账户详情已成功更新"
+        },
+        "passwordForm": {
+            "title": "更改密码",
+            "confirmPassword": "确认密码",
+            "oldPassword": "旧密码",
+            "newPassword": "新密码",
+            "newPasswordConfirm": "确认新密码"
+        }
+    },
+    "orderPage": {
+        "title": "订单",
+        "backToOrders": "返回我的订单",
+        "orderCode": "订单编号",
+        "items": "商品",
+        "shippingAddress": "配送地址",
+        "billingAddress": "账单地址",
+        "shippingMethod": "配送方式",
+        "discounts": "折扣",
+        "totalPrice": "总价格",
+        "quantity": "数量",
+        "customerName": "客户姓名",
+        "email": "电子邮件",
+        "phone": "电话",
+        "orderStatus": "订单状态",
+        "fulfillmentMethod": "物流方式",
+        "trackingCode": "物流单号"
+    },
+    "ordersPage": {
+        "title": "我的订单",
+        "loading": "正在加载订单...",
+        "orderDate": "订单日期",
+        "orderCode": "订单编号",
+        "totalQuantity": "总数量",
+        "totalItems": "总商品",
+        "totalPrice": "总价格",
+        "loadMore": "加载更多",
+        "viewOrder": "查看订单",
+        "searchOrder": "搜索订单",
+        "lookForOrder": "按编号查找订单"
+    },
+    "addressForm": {
+        "title": "我的地址",
+        "phone": "电话",
+        "fullName": "全名",
+        "company": "公司",
+        "streetLine1": "街道地址",
+        "streetLine2": "公寓、套房等",
+        "city": "城市",
+        "countryCode": "国家",
+        "province": "州/省",
+        "postalCode": "邮政编码",
+        "defaultShippingAddress": "默认配送地址",
+        "defaultBillingAddress": "默认账单地址",
+        "cancel": "取消",
+        "update": "更新地址",
+        "add": "添加地址",
+        "edit": "编辑地址",
+        "delete": "删除地址",
+        "errors": {
+            "root": {
+                "invalid": "发送表单时发生错误。请更正以下错误",
+                "closeButton": "关闭"
+            },
+            "phone": {
+                "required": "电话是必需的"
+            },
+            "fullName": {
+                "required": "全名是必需的"
+            },
+            "company": {
+                "required": "公司是必需的"
+            },
+            "streetLine1": {
+                "required": "街道地址是必需的"
+            },
+            "streetLine2": {
+                "required": "公寓、套房等是必需的"
+            },
+            "city": {
+                "required": "城市是必需的"
+            },
+            "countryCode": {
+                "required": "国家是必需的"
+            },
+            "province": {
+                "required": "州/省是必需的"
+            },
+            "postalCode": {
+                "required": "邮政编码是必需的"
+            }
+        }
+    }
+}

@@ -1,0 +1,152 @@
+{
+    "home": "Home",
+    "signIn": "Sign in",
+    "signInTitle": "Sign in to your account",
+    "signUp": "Sign up",
+    "signUpTitle": "Create a new account",
+    "signOut": "Sign out",
+    "resetPasswordTitle": "Reset your password",
+    "addressesPageTitle": "Addresses",
+    "or": "or",
+    "signInWithGoogle": "Sign in with Google",
+    "username": "Username",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "forgotPasswordTitle": "Reset your password",
+    "email": "Email address",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "resetPassword": "Reset password",
+    "setPasswordTitle": "Set your password",
+    "setPasswordInstruction": "Please set a password for your account",
+    "setPassword": "Set password",
+    "passwordSet": "Password set",
+    "passwordSetSuccess": "Your password has been set successfully",
+    "signUpSuccess": "You have successfully signed up, please check your email to verify your account",
+    "forgotPasswordSuccess": "We have sent you an email with instructions to reset your password",
+    "verify": {
+        "success": "Your account has been verified",
+        "fail": "Your account could not be verified",
+        "title": "Verify your account"
+    },
+    "navigation": {
+        "manageAccount": "Manage account",
+        "manageAddresses": "Manage addresses",
+        "manageOrders": "Manage orders",
+        "logout": "Logout"
+    },
+    "accountPage": {
+        "title": "My Account",
+        "lastOrder": {
+            "title": "Last Order",
+            "noOrders": "You have no orders yet",
+            "viewOrder": "View Order",
+            "totalQuantity": "Total Quantity",
+            "totalProducts": "Total Products",
+            "totalPrice": "Total Price",
+            "orderCode": "Order Code",
+            "orderDate": "Order Date"
+        },
+        "detailsForm": {
+            "title": "Account Details",
+            "changeDetails": "Change Details",
+            "addressEmail": "Address email",
+            "firstName": "First name",
+            "lastName": "Last name",
+            "phoneNumber": "Phone number",
+            "successMessage": "Your account details have been updated successfully"
+        },
+        "passwordForm": {
+            "title": "Change Password",
+            "confirmPassword": "Confirm Password",
+            "oldPassword": "Old Password",
+            "newPassword": "New Password",
+            "newPasswordConfirm": "Confirm New Password"
+        }
+    },
+    "orderPage": {
+        "title": "Order",
+        "backToOrders": "Go to My Orders",
+        "orderCode": "Order Code",
+        "items": "Items",
+        "shippingAddress": "Shipping Address",
+        "billingAddress": "Billing Address",
+        "shippingMethod": "Shipping Method",
+        "discounts": "Discounts",
+        "totalPrice": "Total Price",
+        "quantity": "Quantity",
+        "customerName": "Customer Name",
+        "email": "Email",
+        "phone": "Phone",
+        "orderStatus": "Order Status",
+        "fulfillmentMethod": "Method",
+        "trackingCode": "Tracking code"
+    },
+    "ordersPage": {
+        "title": "My Orders",
+        "loading": "Loading orders...",
+        "orderDate": "Order Date",
+        "orderCode": "Order Code",
+        "totalQuantity": "Total Quantity",
+        "totalItems": "Total Items",
+        "totalPrice": "Total Price",
+        "loadMore": "Load More",
+        "viewOrder": "View Order",
+        "searchOrder": "Search Order",
+        "lookForOrder": "Look for an order by code"
+    },
+    "addressForm": {
+        "title": "My Addresses",
+        "phone": "Phone",
+        "fullName": "Full Name",
+        "company": "Company",
+        "streetLine1": "Street address",
+        "streetLine2": "Apartment, suite, etc.",
+        "city": "City",
+        "countryCode": "Country",
+        "province": "State / Province",
+        "postalCode": "Postal Code",
+        "defaultShippingAddress": "Default Shipping Address",
+        "defaultBillingAddress": "Default Billing Address",
+        "cancel": "Cancel",
+        "update": "Update Address",
+        "add": "Add Address",
+        "edit": "Edit Address",
+        "delete": "Delete Address",
+        "errors": {
+            "root": {
+                "invalid": "An errors occurred while sending the form. Please correct the errors below",
+                "closeButton": "Close"
+            },
+            "phone": {
+                "required": "Phone is required"
+            },
+            "fullName": {
+                "required": "Full name is required"
+            },
+            "company": {
+                "required": "Company is required"
+            },
+            "streetLine1": {
+                "required": "Street address is required"
+            },
+            "streetLine2": {
+                "required": "Apartment, suite, etc. is required"
+            },
+            "city": {
+                "required": "City is required"
+            },
+            "countryCode": {
+                "required": "Country is required"
+            },
+            "province": {
+                "required": "State / Province is required"
+            },
+            "postalCode": {
+                "required": "Postal code is required"
+            }
+        }
+    }
+}

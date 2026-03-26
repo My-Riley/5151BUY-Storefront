@@ -1,0 +1,231 @@
+{
+    "seoTitles": {
+        "checkout": "Checkout",
+        "payment": "Payment",
+        "confirmation": "Confirmation"
+    },
+    "steps": {
+        "cart": "Cart",
+        "shipping": "Shipping",
+        "payment": "Payment",
+        "confirmation": "Confirmation"
+    },
+    "orderForm": {
+        "emptyCart": "Your cart is empty",
+        "emptyCartDescription": "You have no items in your shopping cart. Click <1>here</1> to continue shopping.",
+        "whatAccountGives": "Account gives you access to your order history and status. It also allows you to make changes to your personal data and addresses.",
+        "createAccount": "Create an account?",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "shippingDifferentThanBilling": "Is shipping address different than billing address?",
+        "userNeedInvoice": "Do you need an invoice?",
+        "orderSummary": "Order Summary",
+        "contactInfo": "Contact Information",
+        "emailAddress": "Email Address",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "phone": "Phone",
+        "shippingInfo": "Shipping Information",
+        "billingInfo": "Billing Information",
+        "NIP": "NIP",
+        "fullName": "Full Name",
+        "company": "Company",
+        "individual": "Individual",
+        "streetLine1": "Street address",
+        "streetLine2": "Apartment, suite, etc.",
+        "city": "City",
+        "countryCode": "Country",
+        "province": "State / Province",
+        "postalCode": "Postal Code",
+        "continueToPayment": "Continue to Payment",
+        "continueShopping": "Continue Shopping",
+        "regulations": "I accept the <1>regulations</1>.",
+        "terms": "I accept the <1>terms and conditions</1>.",
+        "fillBillingInfo": "Fill in billing info to see shipping options",
+        "fillShippingInfo": "Fill in shipping info to see shipping options",
+        "loadingShippingMethods": "Loading shipping methods...",
+        "noShippingMethodsAvailable": "No shipping methods available for this address",
+        "placeholders": {
+            "emailAddress": "Email Address",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "phoneNumber": "Phone Number",
+            "phone": "Phone",
+            "fullName": "Full Name",
+            "company": "Company",
+            "streetLine1": "Street address",
+            "streetLine2": "Apartment, suite, etc.",
+            "city": "City",
+            "countryCode": "Country",
+            "province": "State / Province",
+            "postalCode": "Postal Code",
+            "NIP": "NIP",
+            "password": "Password",
+            "confirmPassword": "Confirm Password"
+        },
+        "errors": {
+            "root": {
+                "invalid": "An errors occurred while sending the form. Please correct the errors below",
+                "closeButton": "Close"
+            },
+            "emailAddress": {
+                "required": "Email address is required",
+                "email": "Email address is invalid"
+            },
+            "firstName": {
+                "required": "First name is required"
+            },
+            "lastName": {
+                "required": "Last name is required"
+            },
+            "phone": {
+                "required": "Phone is required"
+            },
+            "fullName": {
+                "required": "Full name is required"
+            },
+            "company": {
+                "required": "Company is required"
+            },
+            "streetLine1": {
+                "required": "Street address is required"
+            },
+            "streetLine2": {
+                "required": "Apartment, suite, etc. is required"
+            },
+            "city": {
+                "required": "City is required"
+            },
+            "countryCode": {
+                "required": "Country is required"
+            },
+            "province": {
+                "required": "State / Province is required"
+            },
+            "postalCode": {
+                "required": "Postal code is required"
+            },
+            "terms": {
+                "required": "Terms and conditions are required"
+            },
+            "regulations": {
+                "required": "Regulations are required"
+            },
+            "NIP": {
+                "required": "NIP is required"
+            },
+            "password": {
+                "required": "Password is required"
+            },
+            "confirmPassword": {
+                "required": "Confirm password is required",
+                "notMatch": "Passwords do not match"
+            }
+        }
+    },
+    "orderSummary": {
+        "title": "Order Summary",
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "shipping": "Shipping",
+        "total": "Total",
+        "quantity": "Quantity",
+        "remove": "Remove",
+        "customerAlsoBought": {
+            "title": "Clients also bought",
+            "addToOrder": "Add to order"
+        },
+        "YMAL": {
+            "title": "You may also like",
+            "addToCart": "Add to cart"
+        }
+    },
+    "deliveryMethod": {
+        "title": "Delivery Method",
+        "required": "*(One of delivery method is required)",
+        "errors": {
+            "required": "Delivery method is required"
+        }
+    },
+    "paymentMethod": {
+        "title": "Select Payment Method",
+        "submit": "Submit payment",
+        "back": "Back",
+        "notAvailable": "Default payment method is not available",
+        "success": "Return success",
+        "error": "Return error",
+        "selectToContinue": "Select payment method to continue",
+        "decline": "Return declined",
+        "dummyMethods": {
+            "success": "Dummy payment success",
+            "error": "Dummy payment error",
+            "decline": "Dummy payment decline"
+        },
+        "braintree": {
+            "title": "Payment Information",
+            "loading": "Loading payment form...",
+            "selectToContinue": "Please enter your payment information to continue"
+        },
+        "stripe": {
+            "title": "Payment Information",
+            "loading": "Loading payment form...",
+            "selectToContinue": "Please enter your payment information to continue"
+        }
+    },
+    "paymentPage": {
+        "finalizeOrder": "Finalize Your Order",
+        "returning": "Returning...",
+        "secureCheckout": "Secure Checkout",
+        "selectPaymentMethod": "Select Payment Method",
+        "creditCard": "Credit Card",
+        "paySecurely": "Pay securely with Visa, Mastercard",
+        "paypal": "PayPal",
+        "fastSecureCheckout": "Fast and secure checkout",
+        "alipay": "Alipay",
+        "alipayDescription": "Pay with Alipay - China's leading payment platform",
+        "wechatpay": "WeChat Pay",
+        "wechatpayDescription": "Pay with WeChat Pay - China's popular mobile payment platform",
+        "securePayment": "Secure payment",
+        "paymentSetupFailed": "Payment Setup Failed",
+        "tryAgain": "Try Again",
+        "cardDetails": "Card Details (Stripe)",
+        "cardNumber": "Card Number",
+        "expiry": "Expiry",
+        "cvc": "CVC",
+        "saveCard": "Save card for future purchases",
+        "processing": "Processing...",
+        "pay": "Pay",
+        "continueToPaypal": "CONTINUE TO PAYPAL",
+        "paypalRedirect": "You will be redirected to PayPal to complete your purchase.",
+        "continueToAlipay": "CONTINUE TO ALIPAY",
+        "alipayRedirect": "You will be redirected to Alipay to complete your purchase.",
+        "alipayRedirectNote": "Please complete the payment on the Alipay page",
+        "continueToWechatpay": "CONTINUE TO WECHAT PAY",
+        "wechatpayRedirect": "You will be redirected to WeChat Pay to complete your purchase.",
+        "wechatpayRedirectNote": "Scan the QR code with WeChat to complete payment",
+        "selectedPaymentMethod": "Selected payment method:",
+        "redirectToComplete": "You'll be redirected to complete your purchase.",
+        "continue": "Continue",
+        "paymentsSecure": "Payments are secure and encrypted",
+        "errors": {
+            "cardNumberIncomplete": "Your card number is incomplete.",
+            "expiryIncomplete": "Your card's expiration date is incomplete.",
+            "cvcIncomplete": "Your card's security code is incomplete.",
+            "paymentFailed": "Payment failed",
+            "sessionExpired": "Payment session expired. Refreshing payment session...",
+            "processing": "Payment is being processed. Please wait...",
+            "processingFailed": "Payment processing failed",
+            "paypalNotFound": "PayPal payment method not found",
+            "alipayNotFound": "Alipay payment method not found",
+            "wechatpayNotFound": "WeChat Pay payment method not found",
+            "unableToComplete": "Unable to complete payment. Please try again or select a different payment method.",
+            "unableToProcess": "Unable to process payment. Please try again.",
+            "unableToReturn": "Unable to return to checkout. Please try again."
+        }
+    },
+    "confirmation": {
+        "orderReceived": "Your order <1>{{code}}</1> has been received",
+        "orderCancelled": "Your order <1>{{code}}</1> has been cancelled",
+        "orderNotFound": "Order not found"
+    }
+}

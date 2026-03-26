@@ -1,0 +1,22 @@
+{
+    "add-to-cart": "加入购物车",
+    "buy-now": "立即购买",
+    "sku": "SKU",
+    "weight": "重量",
+    "best-seller": "最畅销",
+    "description": "商品描述",
+    "details": "商品规格",
+    "product-details": "商品详情",
+    "stock-levels": {
+        "in-stock": "有货",
+        "out-of-stock": "缺货",
+        "low-stock": "快点，仅剩{{value}}件！🔥"
+    },
+    "recently-viewed": "最近浏览",
+    "clients-also-bought": "客户还购买了",
+    "size-guide": "尺码指南",
+    "size-guide-unit": "CM",
+    "size-guide-note": "选择球衣尺码时请注意：a. 若身高与体重建议不同尺码，请以体重为准；b. 手工测量可能存在约 1 - 3cm 的误差。",
+    "size-guide-footer-title": "球迷球衣尺码表"
+}
+

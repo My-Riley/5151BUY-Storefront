@@ -1,0 +1,22 @@
+{
+    "add-to-cart": "Thêm vào giỏ hàng",
+    "buy-now": "Mua ngay",
+    "sku": "SKU",
+    "weight": "Trọng lượng",
+    "best-seller": "Bán chạy nhất",
+    "description": "Mô tả sản phẩm",
+    "details": "Thông số sản phẩm",
+    "product-details": "Chi tiết sản phẩm",
+    "stock-levels": {
+        "in-stock": "Còn hàng",
+        "out-of-stock": "Hết hàng",
+        "low-stock": "Nhanh lên chỉ còn {{value}} sản phẩm! 🔥"
+    },
+    "recently-viewed": "Đã xem gần đây",
+    "clients-also-bought": "Khách hàng cũng đã mua",
+    "size-guide": "Hướng dẫn kích thước",
+    "size-guide-unit": "CM",
+    "size-guide-note": "Khi chọn size áo, lưu ý: a. Nếu chiều cao và cân nặng gợi ý khác nhau, hãy ưu tiên cân nặng. b. Kích thước có thể sai lệch khoảng 1 - 3cm do đo thủ công.",
+    "size-guide-footer-title": "Bảng kích thước áo Fan Jersey"
+}
+
